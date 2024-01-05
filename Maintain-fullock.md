@@ -1,7 +1,8 @@
+```
 $ fedpkg --user=hiwkby clone ${PKG_NAME}; cd ${PKG_NAME}
 $ vi ${PKG_NAME}.spec
 $ export NEW_VERSION=1.0.57
-$ wget [https://github.com/yahoojapan/fullock/archive/v${NEW_VERSION}/fullock-${NEW_VERSION}.tar.gz](https://github.com/yahoojapan/fullock/archive/v$%7BNEW_VERSION%7D/fullock-$%7BNEW_VERSION%7D.tar.gz)
+$ wget https://github.com/yahoojapan/fullock/archive/v${NEW_VERSION}/fullock-${NEW_VERSION}.tar.gz
 
 2. モック環境でビルド
 $ fedpkg mockbuild --enablerepo=local
@@ -22,3 +23,4 @@ $ fedpkg push
 Do an 'official' build of the latest pushed changes
 $ fedpkg build
 $ fedpkg update
+```
